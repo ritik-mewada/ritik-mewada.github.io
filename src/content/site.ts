@@ -56,7 +56,7 @@ type Experience = {
 export const experience: Experience[] = [
   {
     company: "Maestro Digital Mine",
-    role: "Quality Assurance Engineer",
+    role: "Quality Assurance Specialist",
     url: "https://maestrodigitalmine.com",
     location: "Ontario, Canada",
     start: "Jul 2026",

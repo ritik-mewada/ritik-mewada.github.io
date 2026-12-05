@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/ritik-mewada/portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/ritik-mewada/portfolio/actions/workflows/ci.yml)
 
-Personal portfolio of Ritik Mewada, Quality Assurance Engineer. Live at **[ritik-mewada.github.io](https://ritik-mewada.github.io)**.
+Personal portfolio of Ritik Mewada, Quality Assurance Specialist. Live at **[ritik-mewada.github.io](https://ritik-mewada.github.io)**.
 
 Built with Next.js 16, React 19, TypeScript, Tailwind CSS v4 and Motion, and exported as a static site for GitHub Pages.
 
