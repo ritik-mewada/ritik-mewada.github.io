@@ -155,7 +155,7 @@ type SkillGroup = { title: string; items: string[] };
 export const skills: SkillGroup[] = [
   {
     title: "Languages",
-    items: ["TypeScript", "JavaScript", "Python", "Java", "SQL", "HTML", "CSS"],
+    items: ["TypeScript", "JavaScript", "Python", "SQL", "HTML", "CSS"],
   },
   {
     title: "Front-end",
@@ -171,15 +171,15 @@ export const skills: SkillGroup[] = [
   },
   {
     title: "Quality & Testing",
-    items: ["Playwright", "Cypress", "Jest", "React Testing Library", "Postman", "Jira", "Test Case Design"],
+    items: ["Playwright", "Jest", "React Testing Library", "Postman", "Jira", "Test Case Design"],
   },
   {
     title: "IoT & Protocols",
-    items: ["Hardware Testing", "Sensor Validation", "Network Testing", "Modbus", "TCP/IP", "MQTT", "Wireshark"],
+    items: ["Hardware Testing", "Network Testing", "Modbus", "TCP/IP", "MQTT"],
   },
   {
     title: "Cloud & DevOps",
-    items: ["Docker", "Kubernetes", "GitHub Actions", "AWS", "Azure", "Linux"],
+    items: ["Docker", "GitHub Actions", "AWS", "Linux"],
   },
 ];
 
