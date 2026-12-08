@@ -20,7 +20,7 @@ export const site = {
     "Software engineer in Ontario: full-stack React and Node.js developer, now testing IoT mine-safety systems at Maestro Digital Mine.",
   about: [
     "I started out building React dashboards and REST APIs, and over the years, I grew into a role where I owned front-end architecture, design systems, and CI/CD pipelines for products used by thousands of people.",
-    "Building software taught me how it can break, and that's what drew me toward quality engineering. I now test the sensors, devices, and networks used to monitor underground mines, where accurate readings are critical to safety.",
+    "Building software taught me how it can break, and that's what drew me toward quality engineering. I now test the IoT systems that keep underground mines safe, from device protocols and networks to the APIs, dashboards, and cloud data behind them.",
     "I enjoy working at the intersection of these two disciplines: developer-minded testing and test-minded development.",
   ],
   location: "Ontario, Canada",
