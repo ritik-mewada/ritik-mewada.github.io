@@ -73,7 +73,7 @@ const jsonLd = {
   name: site.name,
   url: site.url,
   email: `mailto:${site.email}`,
-  jobTitle: "Quality Assurance Specialist",
+  jobTitle: "Quality Assurance Technologist – Embedded Systems",
   worksFor: { "@type": "Organization", name: "Maestro Digital Mine" },
   address: { "@type": "PostalAddress", addressRegion: "ON", addressCountry: "CA" },
   alumniOf: [

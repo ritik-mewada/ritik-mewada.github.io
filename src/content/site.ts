@@ -56,21 +56,19 @@ type Experience = {
 export const experience: Experience[] = [
   {
     company: "Maestro Digital Mine",
-    role: "Quality Assurance Specialist",
+    role: "Quality Assurance Technologist – Embedded Systems",
     url: "https://maestrodigitalmine.com",
     location: "Ontario, Canada",
     start: "Jul 2026",
     end: "Present",
     current: true,
     summary:
-      "Test IoT software systems that monitor safety in underground mines, from field devices and networks through to the cloud.",
+      "Test embedded hardware, firmware, and IoT software that monitor safety in underground mines, from field devices and networks through to the cloud.",
     highlights: [
-      "Design and execute test plans, test cases, and validation strategies for IoT software systems.",
-      "Validate industrial protocols such as Modbus, MQTT, and EtherNet/IP, and troubleshoot networks with packet inspection.",
-      "Run end-to-end tests of device-to-cloud data flow, along with API, backend, and UI testing of dashboards and web apps.",
-      "Build and maintain automated test frameworks for web and backend systems.",
-      "Run performance, stress, and reliability tests under varying network conditions, and support field validation in working mines.",
-      "Analyze logs, report defects, and work with developers through to resolution.",
+      "Develop and execute test plans and validation protocols for embedded systems, hardware, firmware, and industrial IoT software.",
+      "Perform functional, integration, regression, performance, and environmental stress testing, and analyze results for product reliability.",
+      "Troubleshoot industrial communication (Modbus, MQTT, EtherNet/IP), networks, sensors, and control systems, and perform root cause analysis of defects.",
+      "Build automated test scripts, fixtures, and diagnostic tools, calibrate test equipment, and prepare technical reports and QA records.",
     ],
     stack: ["Test Planning", "API Testing", "Test Automation", "UI Testing", "Modbus", "MQTT", "EtherNet/IP", "Network Analysis"],
   },
