@@ -63,9 +63,9 @@ export function GET() {
             <div style={{ fontSize: 96, fontWeight: 700, letterSpacing: -4.5, lineHeight: 1 }}>{site.name}</div>
             <div
               style={{
-                fontSize: 50,
+                fontSize: 35,
                 fontWeight: 700,
-                letterSpacing: -2,
+                letterSpacing: -1.2,
                 marginTop: 14,
                 backgroundImage: "linear-gradient(90deg, #0071e3, #7c3aed 55%, #db2777)",
                 backgroundClip: "text",
